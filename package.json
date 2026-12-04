@@ -1,0 +1,14 @@
+{
+  "name": "wichtel-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tomte the gnome – Advent 2026: letters, plan, log and print script",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "print": "node scripts/print.mjs",
+    "secret-code": "node scripts/secret-code.mjs"
+  }
+}
